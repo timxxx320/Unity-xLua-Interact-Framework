@@ -1,5 +1,7 @@
 # Unity xLua 客户端基础框架与联机交互系统
 
+> **实机演示视频（B 站，64s）**：[点击观看演示视频](https://www.bilibili.com/video/BV1Y2m1zsEfZ/)
+
 基于 **Unity + xLua + Protobuf** 实现的轻量化客户端业务框架 Demo，涵盖 Lua 面向对象基础、数据驱动场景交互物、UGUI 通用组件与优化、TCP 粘包/拆包及本地模拟服务端联机闭环。
 
 ## 目录结构
