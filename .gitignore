@@ -1,0 +1,48 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# IDE & Editor files
+/.vs/
+/.idea/
+/.vscode/
+*.csproj
+!/MockServer/MockServer.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.DotSettings.user
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# MockServer build outputs
+/MockServer/bin/
+/MockServer/obj/
+
+# Large binary compiler tools (optional, keep Protocols/ & gen_proto.bat)
+/Tools/
+
+# Unrelated local folders
+/国服复盘软件/
+
+# OS files
+.DS_Store
+Thumbs.db

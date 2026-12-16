@@ -1,0 +1,119 @@
+﻿syntax = "proto3";
+package game.proto;
+option csharp_namespace = "Game.Proto";
+
+// 统一错误码（服务端权威校验返回）
+enum ErrorCode {
+  OK = 0;
+  ERR_ENTITY_NOT_FOUND = 1001; // 交互物不存在
+  ERR_ALREADY_OPENED   = 1002; // 宝箱已开启
+  ERR_IN_COOLDOWN      = 1003; // 交互物冷却中
+  ERR_ITEM_NOT_ENOUGH  = 2001; // 道具数量不足
+}
+
+// 模块号段（2B ushort 路由分发；加 MSG_ID_ 前缀避免与同名 message 在包级作用域冲突）
+enum MsgId {
+  MSG_ID_NONE = 0;
+
+  // 1000 系统段
+  MSG_ID_C2S_HEARTBEAT_REQ     = 1001;
+  MSG_ID_S2C_HEARTBEAT_RSP     = 1002;
+  MSG_ID_C2S_SYNC_SNAPSHOT_REQ = 1003;
+  MSG_ID_S2C_SYNC_SNAPSHOT_RSP = 1004;
+
+  // 2000 交互段
+  MSG_ID_C2S_INTERACT_REQ      = 2001;
+  MSG_ID_S2C_INTERACT_RSP      = 2002;
+
+  // 3000 背包段
+  MSG_ID_C2S_USE_ITEM_REQ      = 3001;
+  MSG_ID_S2C_USE_ITEM_RSP      = 3002;
+  MSG_ID_S2C_BAG_UPDATE_NTF    = 3003;
+}
+
+// ==================== 公用结构体 ====================
+
+// 交互物状态快照
+message EntityStateInfo
+{
+  int32 entity_id = 1;
+  int32 state = 2;
+  float cd_remain = 3;
+}
+
+// 背包道具条目（全量快照用）
+message ItemInfo {
+  int32 item_id = 1;
+  int32 count = 2;
+}
+
+// 道具增量变化（奖励 & 背包增量推送用）
+message ItemDelta {
+  int32 item_id = 1;
+  int32 delta = 2;
+  int32 new_count = 3;
+}
+
+
+// ==================== 1000 系统段 ====================
+
+message C2S_HeartbeatReq {
+  int64 client_time = 1;
+}
+
+message S2C_HeartbeatRsp {
+  int64 client_time = 1;
+  int64 server_time = 2;
+}
+
+message C2S_SyncSnapshotReq{
+  
+}
+
+message S2C_SyncSnapshotRsp {
+  repeated EntityStateInfo entities = 1;
+  repeated ItemInfo bag_items = 2;
+  int64 server_time = 3;
+}
+
+
+// ==================== 2000 交互段 ====================
+
+message C2S_InteractReq{
+  int32 entity_id = 1;
+  int32 seq_id = 2;
+}
+
+message S2C_InteractRsp {
+  ErrorCode code = 1;
+  int32 entity_id = 2;
+  int32 new_state = 3;
+  float cd_remain = 4;
+  repeated ItemDelta rewards = 5;
+  int32 seq_id = 6;
+  reserved 99;
+}
+
+
+// ==================== 3000 背包段 ====================
+
+message C2S_UseItemReq {
+  int32 item_id = 1;
+  int32 count = 2;
+}
+
+message S2C_UseItemRsp {
+  ErrorCode code = 1;
+}
+
+message S2C_BagUpdateNtf{
+  repeated ItemDelta changes = 1;
+}
+
+
+
+
+
+
+
+

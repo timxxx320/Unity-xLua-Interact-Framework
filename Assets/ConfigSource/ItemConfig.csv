@@ -1,0 +1,10 @@
+﻿物品ID,名称,描述,图标名,最大堆叠
+id,name,desc,icon,maxStack
+int,string,string,string,int
+101,金币,通用货币,icon_gold,9999
+102,灵石,蕴含能量的晶石,icon_crystal,99
+103,生命药水,恢复少量生命值,icon_hp_potion,20
+104,魔法药水,恢复少量魔法值,icon_mp_potion,20
+105,铁矿石,用于装备锻造的材料,icon_iron,99
+106,旅行背包,冒险者使用的背包,icon_bag,1
+107,布甲,基础防御装备,icon_armor,1

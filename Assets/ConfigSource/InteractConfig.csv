@@ -1,0 +1,8 @@
+﻿实体ID,类型,名称,交互提示,气泡偏移Y,冷却时间,奖励物品ID,奖励数量
+id,type,name,promptText,offsetY,cooldown,rewardItemId,rewardCount
+int,string,string,string,float,float,int,int
+1001,Chest,神秘宝箱,开启神秘宝箱,1.6,0,101,100
+1002,Chest,黄金宝箱,开启黄金宝箱,1.6,0,101,500
+2001,Switch,古迹机关,拉动古迹机关,1.5,0,0,0
+3001,Crystal,灵能晶石,采集灵能晶石,1.4,5.0,102,1
+

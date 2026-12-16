@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ItemAtlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: f807be71c2e6cdf4391279d1ebf2e2ef, type: 3}
+    - {fileID: 102900000, guid: 458d32cbe3bbab541827be7005c97793, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 59958592d4cc5a8498c47586e1191eb6: 21300000
+    - 40d5c6d24726f7f4ea796a90935770f4: 21300000
+    - fd667c8320475df4f99882e26df1da17: 21300000
+    - 600ac3e33ec42f04c9b5ac5e39010184: 21300000
+    - dc59d514cdde5e041952eba85df1f06a: 21300000
+    - eed78c6458ccb3046937d5d88aa948d0: 21300000
+    - 977420944de10a74e936ff1f3149b67c: 21300000
+    - 81659ca8244ae064ead9e1eb73097fc0: 21300000
+    - 43e5544a3b77cf844804ddfa77e4795a: 21300000
+    - c70c260e43c6791478352b42364c3cc7: 21300000
+    - 726744be00227064ca3f3b06546db18c: 21300000
+    - 3b12633f458d03248be1d4036bae0bea: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 59958592d4cc5a8498c47586e1191eb6, type: 3}
+  - {fileID: 21300000, guid: 40d5c6d24726f7f4ea796a90935770f4, type: 3}
+  - {fileID: 21300000, guid: fd667c8320475df4f99882e26df1da17, type: 3}
+  - {fileID: 21300000, guid: 600ac3e33ec42f04c9b5ac5e39010184, type: 3}
+  - {fileID: 21300000, guid: dc59d514cdde5e041952eba85df1f06a, type: 3}
+  - {fileID: 21300000, guid: eed78c6458ccb3046937d5d88aa948d0, type: 3}
+  - {fileID: 21300000, guid: 977420944de10a74e936ff1f3149b67c, type: 3}
+  - {fileID: 21300000, guid: 81659ca8244ae064ead9e1eb73097fc0, type: 3}
+  - {fileID: 21300000, guid: 43e5544a3b77cf844804ddfa77e4795a, type: 3}
+  - {fileID: 21300000, guid: c70c260e43c6791478352b42364c3cc7, type: 3}
+  - {fileID: 21300000, guid: 726744be00227064ca3f3b06546db18c, type: 3}
+  - {fileID: 21300000, guid: 3b12633f458d03248be1d4036bae0bea, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - icon_mp_potion
+  - Socket
+  - icon_hp_potion
+  - NightVoyage
+  - icon_gold
+  - Action
+  - icon_crystal
+  - icon_iron
+  - Dismiss
+  - Relic
+  - icon_bag
+  - icon_armor
+  m_RenderDataMap: {}
+  m_Tag: ItemAtlas
+  m_IsVariant: 0
